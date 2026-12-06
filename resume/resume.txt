@@ -1,12 +1,12 @@
 MICHAEL CARRUTH
-ENGINEERING LEADER | AGENTIC AI
+ENGINEERING LEADER | AGENTIC AI | DEVICES | RETAIL PLANNING | ADVERTISING
 mikecarruth@gmail.com  |  linkedin.com/in/mikecarruth  |  mikecarruth.org
 
 PROFILE
-Built Amazon Ads Agent, Amazon Ads' first agentic experience, from an empty team to an unBoxed launch in under a year. Owned the agent harness end to end. 20 years leading platform engineering at Amazon and Microsoft, building teams from zero and shipping systems at global scale. Amazon Bar Raiser since 2016, with 500+ interviews.
+Engineering leader with 20 years at Amazon and Microsoft across agentic AI, consumer devices, retail planning systems, and online advertising. Most recently founded the team that built Amazon Ads Agent, Amazon Ads' first agentic experience, and owned the agent harness from an empty team to an unBoxed launch in under a year. Earlier: scaled device connectivity to 100M+ concurrent connections, automated S&OP for Amazon device sales through 500 retailers in 15 countries, and led advertiser platforms at Amazon and Bing. Builds teams from zero. Amazon Bar Raiser since 2016, with 500+ interviews.
 
 FOCUS
-Agent Harness Engineering | Evals | Tool & MCP Integration | Zero-to-One Product Delivery | Building Engineering Teams | Cross-Org Platform Strategy
+Agent Harnesses & Evals | Tool & MCP Integration | Consumer Device Platforms | S&OP & Planning Systems | Advertising Platforms | Zero-to-One Teams & Products | Cross-Org Platform Strategy
 
 EXPERIENCE
 
@@ -46,7 +46,7 @@ MICROSOFT | Principal Software Development Manager, Windows | 2004-2008
 - Led the Application Compatibility Toolkit team.
 
 TECHNICAL EXPERTISE
-Agent harnesses: agent loops, tool and MCP integration, skills, context management, guardrails, eval systems. AWS and cloud platforms. High-scale messaging and device connectivity. Advertising platforms.
+Agent harnesses: agent loops, tool and MCP integration, skills, context management, guardrails, eval systems. AWS and cloud platforms. High-scale messaging and device connectivity. Retail sales, inventory, and S&OP planning systems. Advertising platforms.
 
 EDUCATION & RECOGNITION
 B.S., Computer Science, Auburn University
